@@ -1,0 +1,23 @@
+    {
+  "@@locale": "en",
+  "appTitle": "NityaJapa",
+  "@appTitle": {
+    "description": "Application title"
+  },
+  "homeTab": "Home",
+  "historyTab": "History",
+  "settingsTab": "Settings",
+  "saveButton": "Save",
+  "resetButton": "Reset",
+  "japaLabel": "Japa",
+  "pradakshineLabel": "Pradakshine",
+  "malasLabel": "Malas",
+  "japaCountValue": "Japa : {count}",
+  "@japaCountValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

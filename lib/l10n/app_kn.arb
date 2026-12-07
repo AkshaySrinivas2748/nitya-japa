@@ -1,0 +1,13 @@
+{
+  "@@locale": "kn",
+  "appTitle": "ನಿತ್ಯಜಪ",
+  "homeTab": "ಮುಖಪುಟ",
+  "historyTab": "ಇತಿಹಾಸ",
+  "settingsTab": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+  "saveButton": "ಉಳಿಸಿ",
+  "resetButton": "ಮರುಹೊಂದಿಸಿ",
+  "japaLabel": "ಜಪ",
+  "pradakshineLabel": "ಪ್ರದಕ್ಷಿಣೆ",
+  "malasLabel": "ಮಾಲೆ",
+  "japaCountValue": "ಜಪ : {count}"
+}

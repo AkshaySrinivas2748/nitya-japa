@@ -1,0 +1,13 @@
+{
+  "@@locale": "hi",
+  "appTitle": "नित्यजप",
+  "homeTab": "होम",
+  "historyTab": "इतिहास",
+  "settingsTab": "सेटिंग्स",
+  "saveButton": "सहेजें",
+  "resetButton": "रीसेट",
+  "japaLabel": "जप",
+  "pradakshineLabel": "प्रदक्षिणा",
+  "malasLabel": "माला",
+  "japaCountValue": "जप : {count}"
+}
